@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game Logo and App Guide</image:title>
+      <image:caption>MU7 Game logo for Android APK overview, compatibility, and safety checks.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/about-us.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game About Us Guide</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/contact-us.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game Contact Us Support Guide</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/disclaimer.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game Disclaimer Notice Guide</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/privacy-policy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game Privacy Policy Guide</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mu7-app.github.io/apk/terms.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://mu7-app.github.io/apk/mu7-logo.webp</image:loc>
+      <image:title>MU7 Game Terms and Conditions Guide</image:title>
+    </image:image>
+  </url>
+
+</urlset>

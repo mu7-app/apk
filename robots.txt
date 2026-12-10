@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mu7-app.github.io/apk/sitemap.xml
